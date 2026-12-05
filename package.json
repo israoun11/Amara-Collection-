@@ -1,0 +1,20 @@
+{
+  "name": "amara",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AMARA luxury womenswear e-commerce platform (React + Express + MongoDB + Cloudinary)",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w server && npm run build -w client",
+    "test": "npm run test -w server && npm run test -w client",
+    "lint": "npm run lint -w server && npm run lint -w client",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md,css}\"",
+    "seed:admin": "npm run seed:admin -w server",
+    "seed:defaults": "npm run seed:defaults -w server",
+    "seed:demo": "npm run seed:demo -w server"
+  },
+  "devDependencies": { "prettier": "^3.3.3" }
+}
