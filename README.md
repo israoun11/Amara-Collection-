@@ -1,4 +1,4 @@
-# AMARA — Luxury Womenswear E-commerce Platform
+# AMARA — Womenswear E-commerce Platform
 
 React + TypeScript storefront and admin dashboard, Express + TypeScript REST API, MongoDB (Mongoose), Cloudinary image management, optional Stripe Checkout (test mode first).
 
